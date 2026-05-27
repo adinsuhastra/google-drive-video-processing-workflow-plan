@@ -1,0 +1,72 @@
+{
+  "demoOnly": true,
+  "containsRealGoogleDriveData": false,
+  "scenario": "Fictional Google Drive video processing metadata sample",
+  "batch": {
+    "batchId": "demo_batch_2026_001",
+    "folderId": "drive_folder_placeholder_demo",
+    "folderName": "demo-upload-batch-001",
+    "status": "ready_for_review",
+    "manualApprovalRequired": true
+  },
+  "files": [
+    {
+      "role": "video",
+      "fileId": "drive_file_placeholder_video_001",
+      "fileName": "demo_product_video_4k.mp4",
+      "mimeType": "video/mp4",
+      "sizeBytes": 8589934592,
+      "sizeReadable": "8 GB",
+      "processingStatus": "metadata_captured",
+      "localDownloadAllowed": false,
+      "notes": "Large video should not be downloaded to a small VPS."
+    },
+    {
+      "role": "thumbnail",
+      "fileId": "drive_file_placeholder_thumbnail_001",
+      "fileName": "demo_product_thumbnail.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 524288,
+      "sizeReadable": "512 KB",
+      "processingStatus": "metadata_captured",
+      "localDownloadAllowed": "only_if_needed",
+      "notes": "Small thumbnail may be safe to download if image processing is required."
+    },
+    {
+      "role": "hashtags",
+      "fileId": "drive_file_placeholder_hashtags_001",
+      "fileName": "demo_product_hashtags.txt",
+      "mimeType": "text/plain",
+      "sizeBytes": 2048,
+      "sizeReadable": "2 KB",
+      "processingStatus": "metadata_captured",
+      "localDownloadAllowed": "only_if_needed",
+      "notes": "Text content can be read if client approves and content is not sensitive."
+    },
+    {
+      "role": "tags",
+      "fileId": "drive_file_placeholder_tags_001",
+      "fileName": "demo_product_tags.txt",
+      "mimeType": "text/plain",
+      "sizeBytes": 2048,
+      "sizeReadable": "2 KB",
+      "processingStatus": "metadata_captured",
+      "localDownloadAllowed": "only_if_needed",
+      "notes": "Text content can be read if client approves and content is not sensitive."
+    }
+  ],
+  "validation": {
+    "requiredRolesPresent": true,
+    "acceptedMimeTypes": true,
+    "videoLocalDownloadBlocked": true,
+    "duplicateFileIdsFound": false,
+    "deletionEligible": false,
+    "deletionReason": "Manual approval and downstream success confirmation are required first."
+  },
+  "nextActions": [
+    "Confirm downstream processing destination.",
+    "Confirm whether destination can use Google Drive file IDs or links.",
+    "Confirm deletion approval rules.",
+    "Run dry-run metadata-only test."
+  ]
+}
